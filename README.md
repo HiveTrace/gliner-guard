@@ -225,21 +225,3 @@ from datasets import load_dataset
 
 ds = load_dataset("hivetrace/pii-bench")   # splits: "entity", "domain"
 ```
-
-## License
-
-Released models and benchmark are distributed under the **Apache-2.0** license.
-
-## Citation
-
-```bibtex
-@misc{minko2026glinerguardunifiedencoder,
-      title={GLiNER Guard: Unified Encoder Family for Production LLM Safety and Privacy},
-      author={Bogdan Minko and Sabrina Sadiekh and Evgeniy Kokuykin},
-      year={2026},
-      eprint={2605.05277},
-      archivePrefix={arXiv},
-      primaryClass={cs.CR},
-      url={https://arxiv.org/abs/2605.05277},
-}
-```
