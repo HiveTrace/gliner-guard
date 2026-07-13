@@ -13,9 +13,9 @@ Because tasks and labels are defined declaratively in a *schema*, the same froze
 
 ![GLiNER-Guard collapses a fragmented guardrail stack into a single forward pass](assets/guardrails-design.png)
 
-Paper: [arXiv:2605.05277](https://arxiv.org/abs/2605.05277) · Model weights:
-[`hivetrace/gliner-guard-omni`](https://huggingface.co/hivetrace/gliner-guard-omni) ·
-[Model collection](https://huggingface.co/collections/hivetrace/gliner-guard-v1)
+Paper: [soon](http:some-link) · Model weights:
+[soon](http:some-link) ·
+[Model collection](http:some-link))
 
 ## Model variants
 
@@ -196,7 +196,7 @@ additional internal safety data.
 ## PII-Bench
 
 A span-level, character-offset **Russian-language** PII benchmark released with the paper:
-[`hivetrace/pii-bench`](https://huggingface.co/datasets/hivetrace/pii-bench). It uses explicit
+[`pii-bench`](http:some-link)). It uses explicit
 `start`/`end` character offsets and entity types, so it evaluates the **whole NER pipeline** end-to-end
 (ML models, rules, and post-processing) rather than token-level IO/BIO/BILOU tagging in isolation.
 
